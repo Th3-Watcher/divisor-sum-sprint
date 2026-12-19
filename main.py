@@ -1,5 +1,6 @@
 import sys
 from math import gcd, isqrt
+from sys import stdin
 
 def is_prime(n):
     if n < 2: return False
